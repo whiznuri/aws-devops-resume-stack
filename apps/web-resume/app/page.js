@@ -35,6 +35,8 @@ const skills = [
       "Frontend: Tailwind CSS, next/font, next/image — migrated this site from PHP to Next.js",
       "PHP 8 (PDO) & MySQL: relational design, transactions, row locking (SELECT … FOR UPDATE)",
       "Web QA: testing against user manuals, bug reports, DevTools Network debugging",
+      "Test design & evidence: risk-based testing, boundary value + robustness, requirements traceability (RTM), mutation testing, reports structured on ISO/IEC/IEEE 29119-3",
+      "AI application safety: LLM text-to-SQL guard (read-only, per-table grants, opt-in per dataset), answer audit with data masking, accuracy evaluation against accepted answer keys",
       "Technical Writing: README, Architecture Decisions, Mermaid flow / sequence / ER diagrams, Test Evidence",
     ],
   },
@@ -53,6 +55,18 @@ const skills = [
       "Nginx Reverse Proxy: multi-domain HTTPS (Let\'s Encrypt / Certbot), path routing with runtime DNS resolve",
       "App security on deploy: least-privilege DB user, secrets in .env (not in git), nginx -t before reload",
       "Linux System Admin (Ubuntu), Git / GitHub / GitLab",
+      "Data platform: Trino, Apache Iceberg, Keycloak (OIDC); pre-merge gate: lint, type check, tests, gitleaks, Trivy",
+    ],
+  },
+
+  {
+    category: "Project Planning & Coordination",
+    items: [
+      "MS Project, S-Curve, Master Schedule, Progress Billing (Field Instruments 1,000+ items)",
+      "Software project plans: decision gates, capacity check per window, critical path, Gantt (Mermaid)",
+      "Prioritization: Eisenhower matrix; S-curve review after real progress (baseline vs actual)",
+      "Requirement / TOR analysis: scope by contract wording, acceptance criteria written as test cases (shift-left)",
+      "Team automation: task board (Notion), release announcements from Claude Code hooks to Discord",
     ],
   },
 
@@ -108,9 +122,9 @@ const journey = [
     note: "เริ่มงานสาย Developer เต็มตัว พัฒนาเว็บด้วย Next.js + FastAPI",
     details:
         {
-          responsibilities: "พัฒนาเว็บแอปในทีม Project และทดสอบระบบเทียบกับคู่มือผู้ใช้",
-          achievements: "TBD",
-          tools: "Next.js, React, FastAPI, Tailwind CSS, Git",
+          responsibilities: "พัฒนาเว็บแอปและแพลตฟอร์มข้อมูลในทีม Project (Next.js + FastAPI) · ทดสอบระบบเทียบกับคู่มือผู้ใช้และข้อกำหนดโครงการ (TOR) · ประสานงาน วางแผนงวดงาน และติดตามสถานะทีม",
+          achievements: "สร้างด่านความปลอดภัยให้ AI Chatbot ที่ตอบจากฐานข้อมูล (SQL อ่านอย่างเดียว · เช็คสิทธิ์รายตาราง · ข้อมูลปิดจาก AI เป็นค่าเริ่มต้น · audit log ที่ปิดค่าข้อมูล) · ทำชุดวัดความแม่นยำ 20 ข้อตามเกณฑ์ที่ประกาศก่อนรัน · ทำแผงหลักฐานการทดสอบแบบ DCS mimic ที่คาลิเบรตด้วย mutation testing · วาง master plan ที่มีประตูตัดสินใจ เช็คกำลังคน และ S-curve",
+          tools: "Next.js, React, FastAPI, SQLAlchemy + Alembic, PostgreSQL, Trino, Keycloak (OIDC), pytest + mutation testing, gitleaks, Trivy, Bitbucket, Notion, Discord webhook, Claude Code hooks, Tailwind CSS, Git",
         },
   },
 
